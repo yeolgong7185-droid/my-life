@@ -28,3 +28,36 @@
 .calendar .week-label{font-size:10px;line-height:1.1}
 .calendar .day-number{font-variant-numeric:tabular-nums}
 @media(max-width:380px){dialog{padding:14px}#editor .actions button{min-width:66px;padding:9px 11px}}
+
+/* v1.3: daily planner, preserving the original app in the menu. */
+.planner-mode #searchForm{display:none}
+.planner-mode main{padding-top:8px;max-width:760px}
+.planner-tools{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:4px 0 12px}
+.planner-picker{display:flex;align-items:center;gap:6px;min-width:0;flex:1;justify-content:center}
+.planner-picker span{font-size:11px;color:var(--muted)}
+.planner-picker input{width:100%;max-width:158px;min-width:0;min-height:42px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:7px;font-size:16px;-webkit-appearance:none;appearance:none}
+.planner-paper{--paper:#212a35;--ink:#e9ecf0;--rule:#3e4b59;--faint:#a9b5c3;--mark:#9ab8ff;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:24px 24px 30px;box-shadow:var(--shadow)}
+html[data-theme=light] .planner-paper{--paper:#fdfaf3;--ink:#30373d;--rule:#ddd7ca;--faint:#7a7770;--mark:#365d88}
+.planner-datebar{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:center;padding:0 0 18px;border-bottom:2px solid var(--rule)}
+.planner-year{font-size:14px;color:var(--faint);letter-spacing:.07em}
+.planner-datebar h1{font-size:35px;line-height:1.3;font-weight:750;letter-spacing:-1.3px;margin-top:4px}
+.planner-datebar h1 span{font-size:17px;font-weight:500;color:var(--faint);letter-spacing:0}
+.planner-arrow{background:transparent;color:var(--mark);font-size:30px;padding:0 12px;min-width:44px}
+.planner-section{margin-top:25px}
+.planner-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:7px}
+.planner-heading h2{font-size:13px;letter-spacing:1.5px;font-weight:750}
+.planner-heading span,.planner-hint{font-size:12px;color:var(--faint)}
+.planner-line{display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--rule);min-height:48px}
+.planner-line>input[type=checkbox]{width:20px;height:20px;margin:0 2px;flex:none;accent-color:var(--mark)}
+.planner-empty-check{display:block;width:20px;height:20px;border:1px solid var(--rule);border-radius:4px;margin:0 2px;flex:none}
+.planner-task{min-width:0;flex:1;padding:7px 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
+.planner-task small{display:block;color:var(--faint);font-size:11px}
+.planner-done .planner-task span{text-decoration:line-through;color:var(--faint)}
+.planner-action{background:transparent;color:var(--faint);padding:3px 5px;min-height:40px;flex:none;font-size:12px;font-weight:500}
+.planner-delete{font-size:22px;color:var(--bad);min-width:30px}
+.planner-plus{font-size:24px;color:var(--mark);min-width:40px}
+.planner-add input{border:0;outline:0;min-width:0;width:0;flex:1;background:transparent;color:var(--ink);font-size:16px;padding:8px 0}
+.planner-add input::placeholder,.planner-memo textarea::placeholder{color:var(--faint);opacity:.85}
+.planner-hint{padding-top:8px}
+.planner-memo textarea{display:block;width:100%;border:0;border-radius:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule) 31px,var(--rule) 32px);font-size:16px;line-height:32px;color:var(--ink);padding:0;resize:vertical;min-height:160px}
+@media(max-width:420px){.planner-mode main{padding-left:12px;padding-right:12px}.planner-paper{padding:20px 16px 24px}.planner-picker span{display:none}.planner-tools{gap:5px}.planner-tools button{padding:5px 8px}.planner-line{gap:6px}}
