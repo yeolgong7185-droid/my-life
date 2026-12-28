@@ -61,3 +61,5 @@ html[data-theme=light] .planner-paper{--paper:#fdfaf3;--ink:#30373d;--rule:#ddd7
 .planner-hint{padding-top:8px}
 .planner-memo textarea{display:block;width:100%;border:0;border-radius:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,var(--rule) 31px,var(--rule) 32px);font-size:16px;line-height:32px;color:var(--ink);padding:0;resize:vertical;min-height:160px}
 @media(max-width:420px){.planner-mode main{padding-left:12px;padding-right:12px}.planner-paper{padding:20px 16px 24px}.planner-picker span{display:none}.planner-tools{gap:5px}.planner-tools button{padding:5px 8px}.planner-line{gap:6px}}
+
+.planner-cloud{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 2px 0}.planner-cloud small{min-width:0;overflow-wrap:anywhere}.planner-cloud button{flex:none}
